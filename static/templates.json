@@ -1138,7 +1138,7 @@
   "source": "https://github.com/passadis/tdd-azd-sc500-cloud-ai-security",
   "demoguide": "https://raw.githubusercontent.com/passadis/tdd-azd-sc500-cloud-ai-security/refs/heads/main/demoguide/demoguide.md",
   "tags": ["apim","appinsights","appservice","az-500","azuresql","azurestorage","bastion","blobstorage","keyvault","loganalytics","mct","new","openai","privateendpoint","privatelink","python","sc-500","sentinel","virtualmachine","vnets"],
-  "cost": "13.00",
+  "cost": "14.00",
   "deploytime": "40",
   "prereqs": "https://raw.githubusercontent.com/passadis/tdd-azd-sc500-cloud-ai-security/refs/heads/main/prereqs.md"
   }
