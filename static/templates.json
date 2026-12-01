@@ -1128,5 +1128,18 @@
   "deploytime": "16",
   "cost": "3",
   "prereqs": "https://github.com/massimobonanni/DBSemanticSearch/blob/main/Prerequisites.md"
+  },
+  {
+  "title": "SC-500 Cloud and AI Security Lab",
+  "description": "Presenter-led SC-500 lab: a fictional AI support app protected by secretless Entra sign-in, an internal API Management AI gateway, private Azure OpenAI, Key Vault, Storage and SQL, Bastion, and Microsoft Sentinel incidents from real audit events.",
+  "preview": "./templates/images/sc500-cloud-ai-security.png",
+  "website": "https://github.com/passadis",
+  "author": "Konstantinos Passadis",
+  "source": "https://github.com/passadis/tdd-azd-sc500-cloud-ai-security",
+  "demoguide": "https://raw.githubusercontent.com/passadis/tdd-azd-sc500-cloud-ai-security/refs/heads/main/demoguide/demoguide.md",
+  "tags": ["apim","appinsights","appservice","az-500","azuresql","azurestorage","bastion","blobstorage","keyvault","loganalytics","mct","new","openai","privateendpoint","privatelink","python","sc-500","sentinel","virtualmachine","vnets"],
+  "cost": "14.00",
+  "deploytime": "40",
+  "prereqs": "https://raw.githubusercontent.com/passadis/tdd-azd-sc500-cloud-ai-security/refs/heads/main/prereqs.md"
   }
 ]
