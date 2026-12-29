@@ -35,6 +35,21 @@ The dev server runs on <http://localhost:4321>. The shared assets
 | `npm run test`         | Run Vitest unit tests                                     |
 | `npm run check`        | Run `astro check` (TS + Astro diagnostics)                |
 
+## GitHub stars
+
+Catalog cards show positive GitHub star counts from `../static/scenario-stars.json`.
+Zero and unknown counts are hidden. Counts are fetched server-side, never by visitors' browsers.
+
+The **Refresh GitHub stars (weekly)** workflow runs Mondays at 06:00 UTC and can also be started manually.
+It commits a changed snapshot to `main` and starts the existing website deployment to publish the new counts.
+No deployment is started when counts are unchanged.
+Failed requests retain previous counts where available, log warnings, and mark the refresh workflow as failed.
+Successful updates can still be committed and published during a partial refresh.
+The workflow requires repository contents/actions write permissions; no additional token secret is required.
+
+For a local refresh, run `npm run fetch-stars` from the repository root with `GITHUB_TOKEN` set in your environment.
+Do not commit the token. Regular manual site deployments use the current committed snapshot.
+
 ## Prod-like local preview (with the production base path)
 
 ```powershell

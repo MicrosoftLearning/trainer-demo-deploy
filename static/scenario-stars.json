@@ -81,7 +81,7 @@
     "stars": 0
   },
   "https://github.com/ronaldbosma/azure-integration-services-quickstart": {
-    "stars": 8
+    "stars": 10
   },
   "https://github.com/petender/azd-storaccnt": {
     "stars": 1
@@ -132,7 +132,7 @@
     "stars": 0
   },
   "https://github.com/SQLtattoo/azd-az104-all-in-one": {
-    "stars": 6
+    "stars": 8
   },
   "https://github.com/petender/azd-ai-agent-service": {
     "stars": 1
@@ -178,5 +178,104 @@
   },
   "https://github.com/petender/demo-mcp-productcatalog": {
     "stars": 3
+  },
+  "https://github.com/petender/azd-betternotes-ai": {
+    "stars": 0
+  },
+  "https://github.com/petender/azd-vmbackup": {
+    "stars": 0
+  },
+  "https://github.com/petender/azd-asrdemo": {
+    "stars": 0
+  },
+  "https://github.com/jmenne/azd-routingdemo": {
+    "stars": 2
+  },
+  "https://github.com/rob-foulkrod/tdd-managed-identity-sql": {
+    "stars": 0
+  },
+  "https://github.com/msrini-MSFT/azd-azure-private-link-service-snat-exhaustion": {
+    "stars": 0
+  },
+  "https://github.com/ronaldbosma/track-availability-in-app-insights": {
+    "stars": 2
+  },
+  "https://github.com/koenraadhaedens/azd-Azure-AI-Foundry-hub-and-project": {
+    "stars": 1
+  },
+  "https://github.com/Jason-Microsoft-MTT/azd-fabric-pause": {
+    "stars": 0
+  },
+  "https://github.com/petender/azd-contapp-demo-v2": {
+    "stars": 0
+  },
+  "https://github.com/Azure-Samples/app-service-networking-samples": {
+    "stars": 23
+  },
+  "https://github.com/koenraadhaedens/azd-rbac-policy-demo": {
+    "stars": 0
+  },
+  "https://github.com/SQLtattoo/az700env": {
+    "stars": 5
+  },
+  "https://github.com/petender/tdd-azd-foundry-healthcare-agents": {
+    "stars": 0
+  },
+  "https://github.com/petender/tdd-azd-private-foundry-aks-apim-afd": {
+    "stars": 0
+  },
+  "https://github.com/petender/tdd-azd-appservice-sql-paas": {
+    "stars": 0
+  },
+  "https://github.com/petender/tdd-azd-ai-language-services": {
+    "stars": 0
+  },
+  "https://github.com/petender/tdd-azd-appservice-sql-webapp": {
+    "stars": 0
+  },
+  "https://github.com/petender/tdd-azd-azure-container-scenarios": {
+    "stars": 0
+  },
+  "https://github.com/petender/tdd-azd-azure-network-manager-demo": {
+    "stars": 0
+  },
+  "https://github.com/petender/tdd-azd-linux-vm-ssh-nsg": {
+    "stars": 0
+  },
+  "https://github.com/petender/tdd-azd-foundry-agentic-agent": {
+    "stars": 0
+  },
+  "https://github.com/koenraadhaedens/azd-azure-vmtool-mcpserver": {
+    "stars": 1
+  },
+  "https://github.com/petender/tdd-azd-foundry-sql-containerapp": {
+    "stars": 0
+  },
+  "https://github.com/petender/tdd-azd-linux-vm-cosmosdb": {
+    "stars": 0
+  },
+  "https://github.com/massimobonanni/AZD-ToDoList": {
+    "stars": 0
+  },
+  "https://github.com/petender/tdd-azd-ha-container-apps-multiregion": {
+    "stars": 0
+  },
+  "https://github.com/petender/tdd-azd-sentinel-threat-detection": {
+    "stars": 0
+  },
+  "https://github.com/petender/tdd-azd-app-service-cosmos-db": {
+    "stars": 0
+  },
+  "https://github.com/petender/tdd-azd-oil-gas-container-apps": {
+    "stars": 0
+  },
+  "https://github.com/koenraadhaedens/azd-erp-crm-odoo-mcp-demo": {
+    "stars": 0
+  },
+  "https://github.com/massimobonanni/DBSemanticSearch": {
+    "stars": 0
+  },
+  "https://github.com/passadis/tdd-azd-sc500-cloud-ai-security": {
+    "stars": 0
   }
 }
