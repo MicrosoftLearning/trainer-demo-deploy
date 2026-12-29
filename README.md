@@ -11,6 +11,9 @@ If you are looking for the Trainer Demo Deploy site, please visit our main site:
 
 This website is built using [Docusaurus 2](https://docusaurus.io/), a modern static website generator.
 
+Requires Node.js 20.19+ (20.x), 22.12+ (22.x), or 24+ for synchronous ESM loading and Jest support.
+The separate [Astro site](site/README.md) requires Node.js 22.23.4 or later.
+
 ### Installation
 
 ```
@@ -112,3 +115,27 @@ $ npm test
 ### Deployment
 
 This repo deploys to GitHub Pages via GitHub Actions (see `.github/workflows/test-deploy.yml`).
+
+## Dependency security maintenance
+
+The root manifest overrides Docusaurus's `tinypool`, `serialize-javascript`, and `websocket-driver`
+dependencies to patched releases. Keep these overrides until their upstream parents permit the patched versions.
+The dependency compatibility tests cover worker option isolation and WebSocket handshakes and messaging.
+
+Both sites override css-what to patched 8.1 or later. Its selector token types remain compatible with the existing
+CSS-select consumers; regression tests cover deep selectors, escaped delimiters, SVG styles, and HTML selection.
+Keep this override until the selector parents permit the patched parser themselves.
+
+Jest and babel-jest use major 30 together. Babel coverage uses test-exclude 8, patched glob 14, and minimatch 11
+through overrides, so no consumers depend on glob's obsolete callback API.
+TypeScript tests use Babel; the unused ts-jest was removed.
+Run `npm test -- --runInBand --coverage` after changing this toolchain, not just the normal test suite.
+SockJS uses a scoped UUID 11 override; tests verify its v4 connection IDs and the patched UUID buffer bounds check.
+
+Webpack stays on the patched 5.104.x line because 5.113 rejects options passed by Docusaurus's WebpackBar plugin.
+DocSearch's AI SDK packages stay on a coordinated patched set; newer patches introduce a vulnerable Undici 5 dependency.
+The unused ideal-image plugin was removed rather than overriding its incompatible, vulnerable sharp dependency.
+
+After changing dependencies, run `npm ci`, `npm test -- --runInBand`, `npm run build`, and `npm audit`.
+Validate the Astro site separately using its documented scripts.
+Do not use `npm audit fix --force`: its suggested parent downgrades are not compatible remediation.

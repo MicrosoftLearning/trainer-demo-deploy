@@ -10,6 +10,9 @@ contents move up one level.
 
 ## Quick start
 
+Use Node.js 22.23.4 or later, as required by the patched Astro release. CI uses Node.js 26.
+The css-what override supplies the patched ESM parser to SVGO; selector and SVG regression tests cover this boundary.
+
 ```powershell
 cd site
 npm install
