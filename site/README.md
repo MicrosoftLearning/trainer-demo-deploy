@@ -12,6 +12,8 @@ contents move up one level.
 
 Use Node.js 22.23.4 or later, as required by the patched Astro release. CI uses Node.js 26.
 The css-what override supplies the patched ESM parser to SVGO; selector and SVG regression tests cover this boundary.
+SVGO's CSS-select consumer is upgraded to major 7 alongside domutils 4.1.2; do not upgrade domutils alone.
+The semver override keeps major 7 on its patched range parser. Deep DOM and SVG regression tests cover these updates.
 
 ```powershell
 cd site

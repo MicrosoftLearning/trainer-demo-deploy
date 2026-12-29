@@ -126,6 +126,19 @@ Both sites override css-what to patched 8.1 or later. Its selector token types r
 CSS-select consumers; regression tests cover deep selectors, escaped delimiters, SVG styles, and HTML selection.
 Keep this override until the selector parents permit the patched parser themselves.
 
+The root `domutils` workspace is a compatibility adapter, not a backport of vulnerable DOM code.
+It delegates to upstream `domutils` 4.1.2 (installed as `patched-domutils`) and restores only the six
+`domhandler` exports removed in domutils 4. Cheerio, cheerio-select, CSS-select, and htmlparser2 use scoped overrides
+to select this workspace until their published versions support the patched API.
+Keep `packages/domutils-compat` available when installing or building the legacy site.
+Regression tests cover deep DOM traversal, bounded feed output, subset removal, Cheerio manipulation, and SVG rendering.
+Remove the adapter and its overrides together once upstream consumers support domutils 4.
+
+The parse5 8 upgrade includes its matching htmlparser2 adapter and hast-util-raw 9.2.2.
+Semver and postcss-selector-parser retain their existing major versions through version-scoped patch overrides.
+The patched HTTP cache policy rejects wildcard Vary responses; regression tests also cover malformed HTML surrogates
+and adversarial selector/version ranges.
+
 Jest and babel-jest use major 30 together. Babel coverage uses test-exclude 8, patched glob 14, and minimatch 11
 through overrides, so no consumers depend on glob's obsolete callback API.
 TypeScript tests use Babel; the unused ts-jest was removed.
